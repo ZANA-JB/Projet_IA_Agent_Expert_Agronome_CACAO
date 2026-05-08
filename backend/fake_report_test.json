@@ -1,0 +1,77 @@
+{
+  "resume_executif": "Analyse centrée sur le feedback du producteur USER-002 en ouest pour la campagne 2026-04. Le lot de Forastero indique une situation liée à Humidité avec une note qualité de 2.0/5.",
+  "analyse_feedbacks": [
+    "Humidité élevée constatée dans le lot de fèves, certaines fèves présentent des traces de moisissure, fermentation irrégulière observée."
+  ],
+  "probleme": "Humidité",
+  "cause_probable": "Cause probable : un défaut de séchage ou de fermentation du lot de Forastero en ouest, affectant la qualité rapportée par la coopérative C1.",
+  "points_critiques": [
+    "Feedback exact : \"Humidité élevée constatée dans le lot de fèves, certaines fèves présentent des traces de moisissure, fermentation irrégulière observée.\"",
+    "Catégorie signalée : Humidité.",
+    "Contrôler le flux de production pour le lot de Forastero en ouest."
+  ],
+  "recommandations": [
+    "Vérifier le tri et le séchage chez la coopérative C1 en ouest.",
+    "Renforcer les contrôles qualité pour le type de fèves Forastero sur la campagne 2026-04.",
+    "Documenter les observations de fermentation pour éviter des défauts similaires."
+  ],
+  "actions_immediates": [
+    "Sous 72h : inspecter le lot de Forastero pour traces de moisissure ou humidité.",
+    "Sous 7 jours : renforcer le tri, le stockage et le séchage à C1.",
+    "Sous 30 jours : revoir le processus de fermentation et adapter les pratiques de séchage."
+  ],
+  "priorite": "faible",
+  "source_examples": [
+    {
+      "id": "SAC-0004",
+      "date_feedback": "2022-02-24",
+      "campagne": "2024-2025",
+      "region": "Bas-Sassandra",
+      "cooperative": "CPSL Soubré",
+      "type_feves": "Forastero",
+      "categorie_probleme": "Humidité",
+      "severite": "Critique",
+      "production_kg": 3188,
+      "note_qualite": 3.8,
+      "feedback_brut": "Les fèves livrées à notre station de Soubré affichaient un taux d'humidité de 12 à 13%, alors que la norme SAC exige un maximum de 8%. Le séchage solaire a été compromis par les pluies continues de novembre. Plusieurs lots ont été refusés à l'exportation par le contrôle qualité du port d'Abidjan.",
+      "points_critiques_extraits": "1. Taux humidité 12-13% (norme ≤8%). 2. Séchage solaire non fiable en saison pluvieuse. 3. Lots refusés au port d'Abidjan.",
+      "recommandations": "1. Installer des séchoirs couverts mécaniques (type solaire indirect) dans les zones à forte pluviométrie. 2. Doter chaque groupement d'hygromètres portables pour mesurer l'humidité avant livraison. 3. Introduire une prime qualité pour lots conformes ≤8%. 4. Mettre en place des abris de séchage semi-permanents subventionnés.",
+      "rapport_auto": "RAPPORT QUALITÉ — CPSL Soubré — Campagne 2023-2024 | Problème critique : excès humidité fèves Forastero (12-13%). Cause : interruption séchage solaire en novembre (pluviométrie intense). Conséquence : refus de lots au port d'Abidjan, pertes financières estimées à 2,1M FCFA. Actions recommandées : déploiement urgent séchoirs couverts, formation hygromètre. Délai : 30 jours. Priorité : CRITIQUE.",
+      "tache_nlp": "generation_rapport"
+    },
+    {
+      "id": "SAC-0013",
+      "date_feedback": "2022-05-27",
+      "campagne": "2024-2025",
+      "region": "San Pedro",
+      "cooperative": "SCOOPS San Pedro",
+      "type_feves": "Hybride local",
+      "categorie_probleme": "Humidité",
+      "severite": "Critique",
+      "production_kg": 8088,
+      "note_qualite": 3.4,
+      "feedback_brut": "Sur les 18 derniers camions livrés en octobre 2023, 11 ont été déclassés au pesage SAC pour humidité excessive entre 11% et 15%. Les producteurs de la zone de Grand-Béréby ne disposent d'aucun abri de séchage. Les fèves sont séchées directement sur la route goudronnée ou sur des bâches posées au sol.",
+      "points_critiques_extraits": "1. 61% des lots déclassés pour humidité 11-15%. 2. Aucun abri de séchage dans la zone de Grand-Béréby. 3. Séchage sur route goudronnée ou sol (contamination risque).",
+      "recommandations": "1. Construction d'urgence d'aires de séchage couvertes à Grand-Béréby. 2. Sensibilisation sur les risques de contamination par le séchage sur route. 3. Suspension des achats aux producteurs sans infrastructure minimum de séchage après 90 jours.",
+      "rapport_auto": "RAPPORT QUALITÉ — SCOOPS San Pedro — Octobre 2023 | ALERTE : 61% lots déclassés humidité 11-15%. Zone Grand-Béréby sans infrastructure séchage. Risque contamination (route goudronnée). Action urgente : construction aires séchage couvertes. Priorité : CRITIQUE.",
+      "tache_nlp": "extraction_critique"
+    },
+    {
+      "id": "SAC-0009",
+      "date_feedback": "2022-06-11",
+      "campagne": "2024-2025",
+      "region": "Gôh",
+      "cooperative": "COOPACI Gagnoa",
+      "type_feves": "Forastero",
+      "categorie_probleme": "Humidité",
+      "severite": "Faible",
+      "production_kg": 1543,
+      "note_qualite": 3.7,
+      "feedback_brut": "Le taux d'humidité de nos fèves tourne autour de 9% en début de campagne principale 2024. Les producteurs connaissent les bonnes pratiques mais manquent d'équipement : hygromètres insuffisants, peu de claies disponibles. La situation est maîtrisable avec un appui matériel.",
+      "points_critiques_extraits": "1. Humidité légèrement élevée à 9% (norme ≤8%). 2. Connaissance théorique présente mais équipement insuffisant.",
+      "recommandations": "1. Doter chaque groupement de 5 hygromètres portables et 20 claies surélevées. 2. Mettre en place un système de prêt d'équipement via la coopérative. 3. Suivi mensuel par les techniciens SAC.",
+      "rapport_auto": "RAPPORT QUALITÉ — COOPACI Gagnoa — Campagne 2024-2025 | Problème mineur : humidité 9%. Bonne maîtrise théorique, insuffisance matérielle. Action : dotation en claies et hygromètres. Priorité : FAIBLE.",
+      "tache_nlp": "recommandation"
+    }
+  ]
+}

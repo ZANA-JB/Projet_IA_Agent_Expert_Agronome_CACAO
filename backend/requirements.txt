@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+pydantic[email]
+sqlalchemy
+aiohttp
+psycopg2-binary
+python-dotenv
+httpx
+python-multipart
+pandas
+motor
+passlib[bcrypt]  # still keep for compatibility, hashing now uses pbkdf2_sha256
+
+python-jose[cryptography]
+pyjwt
+reportlab
+fpdf
+tiktoken
+transformers>=4.34,<5
+requests

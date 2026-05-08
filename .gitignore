@@ -1,0 +1,9 @@
+*.pdf
+*.log
+*.tmp
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+coverage/

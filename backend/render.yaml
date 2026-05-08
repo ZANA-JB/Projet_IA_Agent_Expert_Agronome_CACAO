@@ -1,0 +1,15 @@
+services:
+  - name: sac-backend
+    type: web
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: MONGO_URL
+        fromDatabase: true
+      - key: DB_NAME
+        fromDatabase: true
+      - key: HUGGINGFACE_MODEL
+        fromDatabase: true
+      - key: JWT_SECRET
+        fromDatabase: true
